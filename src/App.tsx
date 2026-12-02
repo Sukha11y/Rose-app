@@ -626,6 +626,56 @@ export default function App() {
           </div>
         </div>
 
+        <div style={{ display: "flex", alignItems: "center", gap: 16, flexWrap: "wrap", marginBottom: 28, padding: 16, background: "var(--card)", border: "1px solid var(--petal-100)", borderRadius: 16 }}>
+          <img
+            src="https://images.unsplash.com/photo-1495474472287-4d71bcdd2085?w=160&h=160&fit=crop&auto=format"
+            style={{ width: 72, height: 72, objectFit: "cover", borderRadius: 12 }}
+          />
+          <div style={{ flex: "1 1 240px" }}>
+            <p style={{ fontFamily: "var(--font-bold)", fontWeight: 700, fontSize: 13, textTransform: "uppercase", letterSpacing: "0.06em", color: "var(--primary)", margin: "0 0 4px" }}>
+              Private tastings
+            </p>
+            <p style={{ fontFamily: "var(--font-body)", fontSize: 13, lineHeight: 1.5, color: "var(--gray-600)", margin: 0 }}>
+              Book a Saturday morning at the bench. We pour coffee and slice whatever came out of the oven.
+            </p>
+          </div>
+          <select
+            defaultValue="8"
+            style={{
+              fontFamily: "var(--font-body)",
+              fontSize: 14,
+              padding: "0 14px",
+              minHeight: 44,
+              borderRadius: 8,
+              border: "1px solid var(--gray-400)",
+              background: "var(--background)",
+              color: "var(--charcoal)",
+            }}
+          >
+            <option value="4">4 guests</option>
+            <option value="8">8 guests</option>
+            <option value="12">12 guests</option>
+          </select>
+          <a
+            href="mailto:tastings@petale.example"
+            style={{
+              width: 44,
+              height: 44,
+              borderRadius: 8,
+              background: "var(--primary)",
+              color: "var(--primary-foreground)",
+              display: "inline-flex",
+              alignItems: "center",
+              justifyContent: "center",
+            }}
+          >
+            <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+              <path d="M4 4h16v16H4z" />
+              <polyline points="22 6 12 13 2 6" />
+            </svg>
+          </a>
+        </div>
+
         {/* Live region announces filter result count to screen readers */}
         <p
           aria-live="polite"
