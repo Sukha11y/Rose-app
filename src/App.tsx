@@ -740,7 +740,7 @@ export default function App() {
           id="main-content"
           style={{ fontFamily: "var(--font-body)", fontSize: 11, color: "#ffd9de", margin: 0 }}
         >
-          © 2026 · All items subject to availability · Rosé Design System
+          © 2026 · All items are subject to availability · Rosé Design System
         </p>
       </footer>
 
