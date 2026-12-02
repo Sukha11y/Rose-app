@@ -626,6 +626,58 @@ export default function App() {
           </div>
         </div>
 
+        <div style={{ display: "flex", alignItems: "center", gap: 16, flexWrap: "wrap", marginBottom: 28, padding: 16, background: "var(--card)", border: "1px solid var(--petal-100)", borderRadius: 16 }}>
+          <img
+            src="https://images.unsplash.com/photo-1509440159596-0249088772ff?w=160&h=160&fit=crop&auto=format"
+            alt="Loaf reserved for same-day pickup"
+            style={{ width: 72, height: 72, objectFit: "cover", borderRadius: 12 }}
+          />
+          <div style={{ flex: "1 1 220px" }}>
+            <p style={{ fontFamily: "var(--font-bold)", fontWeight: 700, fontSize: 13, textTransform: "uppercase", letterSpacing: "0.06em", color: "var(--primary)", margin: "0 0 4px" }}>
+              Same-day pickup
+            </p>
+            <p style={{ fontFamily: "var(--font-body)", fontSize: 13, lineHeight: 1.5, color: "var(--gray-600)", margin: 0 }}>
+              Leave a number and we will text you when your loaf is ready. Holds last until 2 pm.
+            </p>
+          </div>
+          <div style={{ display: "flex", gap: 8, alignItems: "center" }}>
+            <input
+              type="tel"
+              placeholder="Mobile number"
+              style={{
+                fontFamily: "var(--font-body)",
+                fontSize: 14,
+                padding: "0 14px",
+                minHeight: 44,
+                borderRadius: 8,
+                border: "1px solid var(--gray-400)",
+                background: "var(--background)",
+                color: "var(--charcoal)",
+              }}
+            />
+            <button
+              type="button"
+              style={{
+                width: 44,
+                height: 44,
+                borderRadius: 8,
+                border: "none",
+                background: "var(--primary)",
+                color: "var(--primary-foreground)",
+                display: "inline-flex",
+                alignItems: "center",
+                justifyContent: "center",
+                cursor: "pointer",
+              }}
+            >
+              <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" strokeLinecap="round" strokeLinejoin="round" aria-hidden="true">
+                <line x1="22" y1="2" x2="11" y2="13" />
+                <polygon points="22 2 15 22 11 13 2 9 22 2" />
+              </svg>
+            </button>
+          </div>
+        </div>
+
         {/* Live region announces filter result count to screen readers */}
         <p
           aria-live="polite"
