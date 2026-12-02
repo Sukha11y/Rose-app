@@ -709,6 +709,31 @@ export default function App() {
           Pétale Boulangerie &amp; Pâtisserie
         </p>
 
+        {/* A11Y-SEED 9 (CRITICAL) — WCAG 1.3.1 / 4.1.2: text field has no
+            label, aria-label, or aria-labelledby. Placeholder text disappears
+            on input and is not an accessible name. */}
+        <input
+          type="email"
+          placeholder="Email for pickup updates"
+          style={{
+            fontFamily: "var(--font-body)",
+            fontSize: 13,
+            padding: "8px 12px",
+            border: "1px solid var(--gray-400)",
+            borderRadius: 8,
+            minHeight: 44,
+          }}
+        />
+
+        {/* A11Y-SEED 10 (SERIOUS) — WCAG 2.4.4 / 4.1.2: link has an href but
+            no accessible name. The only child is hidden from assistive tech. */}
+        <a href="#hours" style={{ display: "inline-flex", alignItems: "center", justifyContent: "center", width: 44, height: 44 }}>
+          <svg width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" strokeWidth="2" aria-hidden="true">
+            <circle cx="12" cy="12" r="9" />
+            <polyline points="12 7 12 12 16 14" />
+          </svg>
+        </a>
+
         {/* A11Y-SEED 8 (LOW) — WCAG 2.4.4 Link Purpose: link text conveys no
             destination when read out of context in a links list. */}
         <a href="#" style={{ fontFamily: "var(--font-body)", fontSize: 11, color: "var(--gray-600)" }}>
@@ -740,7 +765,7 @@ export default function App() {
           id="main-content"
           style={{ fontFamily: "var(--font-body)", fontSize: 11, color: "#ffd9de", margin: 0 }}
         >
-          © 2026 · All items subject to availability · Rosé Design System
+          © 2026 · All items are subject to availability · Rosé Design System
         </p>
       </footer>
 
